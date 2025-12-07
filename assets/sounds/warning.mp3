@@ -1,0 +1,6 @@
+# This is a placeholder for warning.mp3
+# To add a real warning sound:
+# 1. Download a warning sound file (MP3 format)
+# 2. Rename it to "warning.mp3"
+# 3. Place it in this assets/sounds/ folder
+# 4. The audio service will automatically use it
